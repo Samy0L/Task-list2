@@ -53,12 +53,13 @@ function writeEmail(event) {
                 Intră
             </button>
         </form>
-        <Ceas v-else />
-
-        <br />
-        <button @click="isAuthenticate = false" class="w-full rounded-lg bg-brand py-2 font-semibold text-white">
-            Iesire
-        </button>
+        <div v-else>
+            <Ceas />
+            <br />
+            <button @click="isAuthenticate = false" class="w-full rounded-lg bg-brand py-2 font-semibold text-white">
+                Iesire
+            </button>
+        </div>
     </main>
 </template>
 
