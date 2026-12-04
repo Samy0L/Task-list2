@@ -7,14 +7,16 @@ Update it at the end of a work session. Delete what is finished.
 
 ## In progress
 
-- Login page (spec to be written in docs/specs/login.md). No code yet.
+- Login validation: docs/specs/login-validation.md is drafted; approval pending.
+  The login form exists in App.vue; its password visibility state currently
+  sits outside script setup and needs to move inside when preserving the toggle.
 - GitHub Pages: Docker install/build added to Actions; dist is ignored and
   untracked. Local install, build and bin/check passed. First Actions run
   after committing and pushing to main is still pending.
 
 ## Open questions
 
-- Which login fields, UI language and test accounts? The human decides and adds them by hand.
+- Approve the login validation spec before implementation.
 - Roles, branch and commit rules, release: the human fills them in by hand.
 
 ## Rejected proposals
