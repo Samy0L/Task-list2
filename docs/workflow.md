@@ -13,4 +13,12 @@ pull request or making a release.
 
 ## Releases
 
-TODO: how a version is released or deployed, if the project has that step.
+GitHub Pages is deployed by `.github/workflows/static.yml` on pushes to
+`main`, or manually through `workflow_dispatch`. The workflow starts the
+Docker Compose app container, runs `yarn install --immutable` and `yarn build`,
+stops the container, then uploads `dist/` and deploys it to GitHub Pages.
+The install and build run as root inside the CI container because the
+runner's workspace owner may differ from the local app user.
+
+`dist/` is generated output and is ignored by Git. Commit source changes,
+the lockfile and deployment configuration; the workflow generates the site.

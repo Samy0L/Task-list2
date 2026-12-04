@@ -8,6 +8,9 @@ Update it at the end of a work session. Delete what is finished.
 ## In progress
 
 - Login page (spec to be written in docs/specs/login.md). No code yet.
+- GitHub Pages: Docker install/build added to Actions; dist is ignored and
+  untracked. Local install, build and bin/check passed. First Actions run
+  after committing and pushing to main is still pending.
 
 ## Open questions
 
