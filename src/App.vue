@@ -30,6 +30,8 @@ function writeEmail(event) {
 }
 </script>
 
+const showPassword = ref(false)
+
 <template>
     <main class="flex min-h-screen items-center justify-center bg-slate-100 p-4">
         <!-- <form @submit="login" class="w-full max-w-sm space-y-4 rounded-2xl bg-white p-8 shadow"> -->
@@ -46,7 +48,8 @@ function writeEmail(event) {
             </label>
             <label class="block">
                 Parolă
-                <input type="password" v-model="password" class="mt-1 w-full rounded-lg border px-3 py-2" />
+                <input :type="showPassword ? 'text' : 'password'" v-model="password" class="mt-1 w-full rounded-lg border px-3 py-2" />
+                <i @click="showPassword = !showPassword" :class="showPassword ? 'bi bi-eye-slash' : 'bi bi-eye'" class="absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer text-lg text-slate-400"></i>
             </label>
             <!-- <button type="submit" class="w-full rounded-lg bg-brand py-2 font-semibold text-white"> -->
             <button @click="login" class="w-full rounded-lg bg-brand py-2 font-semibold text-white">
